@@ -1,0 +1,46 @@
+{
+  "name": "hey-titi",
+  "private": true,
+  "type": "module",
+  "version": "10.0.0",
+  "scripts": {
+    "dev": "tsx server.ts",
+    "build": "vite build && esbuild server.ts --bundle --platform=node --format=cjs --packages=external --sourcemap --outfile=dist/server.cjs",
+    "start": "node dist/server.cjs",
+    "lint": "tsc --noEmit",
+    "doctor": "node scripts/doctor.mjs",
+    "smoke": "tsx services/api/src/smoke.ts",
+    "test:voice": "tsx scripts/test-voice-pipeline.ts",
+    "test:core": "tsx scripts/test-engine.ts",
+    "test:arch": "node scripts/test-architecture.mjs",
+    "test:agent": "tsx scripts/test-agent-orchestrator.mjs",
+    "test:agent-2": "tsx scripts/test-agent-2.mjs",
+    "test-agent-orchestrator": "tsx scripts/test-agent-orchestrator.mjs",
+    "test": "node scripts/test-architecture.mjs && tsx scripts/test-engine.ts && tsx scripts/test-agent-orchestrator.mjs && tsx scripts/test-agent-2.mjs && tsx scripts/test-voice-pipeline.ts && tsx services/api/src/smoke.ts"
+  },
+  "dependencies": {
+    "@google/genai": "^2.17.1",
+    "@supabase/supabase-js": "^2.54.0",
+    "cors": "^2.8.5",
+    "dotenv": "^17.2.1",
+    "express": "^5.1.0",
+    "lucide-react": "^0.468.0",
+    "motion": "^13.1.0",
+    "multer": "^2.0.2",
+    "react": "^19.1.1",
+    "react-dom": "^19.1.1"
+  },
+  "devDependencies": {
+    "@types/cors": "^2.8.19",
+    "@types/express": "^5.0.3",
+    "@types/multer": "^2.0.0",
+    "@types/node": "^24.3.0",
+    "@types/react": "^19.1.10",
+    "@types/react-dom": "^19.1.7",
+    "@vitejs/plugin-react": "^5.0.2",
+    "esbuild": "^0.25.0",
+    "tsx": "^4.20.3",
+    "typescript": "^5.9.2",
+    "vite": "^7.1.2"
+  }
+}

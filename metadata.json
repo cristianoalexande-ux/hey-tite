@@ -1,0 +1,11 @@
+{
+  "name": "Hey Titi",
+  "description": "Seu segundo cérebro - assistente pessoal brasileiro para guardar e lembrar informações, documentos, objetos e lembretes por voz e chat.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
